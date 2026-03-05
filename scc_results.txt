@@ -1,0 +1,5 @@
+Strongly Connected Components:
+SCC 1: ['a', 'b', 'c']
+SCC 2: ['d', 'e', 'f']
+SCC 3: ['g']
+SCC 4: ['h']
